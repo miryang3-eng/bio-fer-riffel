@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fer Riffel</title>
+<meta name="description" content="Sexualidade integrada, corpo, energia vital e magnetismo. Reconexão profunda, ativação e expansão." />
+<meta property="og:title" content="Fer Riffel" />
+<meta property="og:description" content="Sexualidade integrada, corpo, energia vital e magnetismo." />
+<meta property="og:image" content="images/perfil.jpg" />
+<meta name="theme-color" content="#2a0810" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #2a0810; }
+  ::selection { background: #cfa15f; color: #2a0810; }
+
+  .fer-cta-more {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin-top: 8px;
+    color: #e6cdbf; text-decoration: none; font-size: 11.5px; font-weight: 600; letter-spacing: 0.22em;
+    text-transform: uppercase; border-bottom: 1px solid rgba(207,161,95,0.6); padding-bottom: 4px;
+    transition: color .25s ease, border-color .25s ease;
+  }
+  .fer-cta-more:hover { color: #f7c277; border-bottom-color: #f7c277; }
+
+  .fer-social {
+    border: 1px solid rgba(207,161,95,0.45); border-radius: 999px; padding: 10px 22px;
+    color: rgba(243,230,221,0.88); text-decoration: none; font-size: 11px; font-weight: 500;
+    letter-spacing: 0.18em; text-transform: uppercase; transition: background .25s ease, border-color .25s ease;
+  }
+  .fer-social:hover { background: rgba(207,161,95,0.14); border-color: #cfa15f; }
+
+  @keyframes ferPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(207,161,95,0.0), 0 18px 44px rgba(0,0,0,0.4); transform: scale(1); }
+    50%      { box-shadow: 0 0 46px 8px rgba(224,123,57,0.42), 0 18px 44px rgba(0,0,0,0.4); transform: scale(1.022); }
+  }
+  @keyframes ferGlow {
+    0%, 100% { opacity: 0.35; transform: scale(1); }
+    50%      { opacity: 0.9; transform: scale(1.12); }
+  }
+  @keyframes ferEmber {
+    0%   { transform: translateY(0) scale(1); opacity: 0; }
+    12%  { opacity: 0.95; }
+    100% { transform: translateY(-86px) translateX(var(--drift,0px)) scale(0.25); opacity: 0; }
+  }
+  @keyframes ferFlicker {
+    0%, 100% { opacity: 0.8; } 25% { opacity: 0.55; } 50% { opacity: 1; } 75% { opacity: 0.7; }
+  }
+  @keyframes ferShimmer { to { background-position: 220% center; } }
+  @keyframes ferSwayBig {
+    0%, 100% { transform: translateX(0) rotate(0deg); } 50% { transform: translateX(6px) rotate(0.5deg); }
+  }
+  @keyframes ferScales { to { stroke-dashoffset: -36; } }
+</style>
+</head>
+<body>
+
+<div style="min-height: 100vh; background: radial-gradient(120% 80% at 50% -8%, #5a1626 0%, #3a0d18 45%, #2a0810 100%); padding: 0; font-family: 'Jost', sans-serif; color: #f3e6dd; display: flex; flex-direction: column; align-items: center;">
+
+  <!-- ====== CARTÃO DA BIO ====== -->
+  <div style="position: relative; width: 100%; max-width: 480px;">
+
+    <div style="position: relative;">
+      <div style="position: relative; overflow: hidden; background: radial-gradient(120% 60% at 50% 0%, #5c1525 0%, #3a0d18 55%, #260710 100%); padding: 56px 26px 52px; display: flex; flex-direction: column; align-items: center; box-sizing: border-box; min-height: 100vh;">
+
+        <!-- brilho de fundo (magnetismo) -->
+        <div style="position: absolute; top: -40px; left: 50%; transform: translateX(-50%); width: 320px; height: 320px; background: radial-gradient(circle, rgba(224,123,57,0.22) 0%, rgba(224,123,57,0) 68%); pointer-events: none; animation: ferGlow 7s ease-in-out infinite;"></div>
+
+        <!-- serpente grande no fundo -->
+        <svg width="380" height="1056" viewBox="0 0 360 1000" fill="none" style="position: absolute; top: -8px; right: -46px; z-index: 0; pointer-events: none; opacity: 0.35; transform-origin: bottom center; animation: ferSwayBig 9s ease-in-out infinite; filter: drop-shadow(0 0 18px rgba(224,123,57,0.45));">
+          <defs>
+            <linearGradient id="serpBody" x1="0" y1="1000" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#7a4d24"/>
+              <stop offset="0.55" stop-color="#cfa15f"/>
+              <stop offset="1" stop-color="#f0c27e"/>
+            </linearGradient>
+          </defs>
+          <!-- cauda afinando -->
+          <path d="M170 900 C152 933 130 953 96 962" stroke="url(#serpBody)" stroke-width="11" stroke-linecap="round" fill="none"/>
+          <path d="M128 946 C116 954 106 958 96 962" stroke="url(#serpBody)" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <!-- corpo -->
+          <path d="M170 900 C320 830 330 740 190 670 C60 605 50 520 210 462 C340 415 340 330 215 268 C140 230 120 180 170 130 C215 85 225 40 195 -30" stroke="url(#serpBody)" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <!-- textura de escamas -->
+          <path d="M170 900 C320 830 330 740 190 670 C60 605 50 520 210 462 C340 415 340 330 215 268 C140 230 120 180 170 130 C215 85 225 40 195 -30" stroke="#5c3a1a" stroke-width="16" stroke-linecap="round" fill="none" stroke-dasharray="5 9" opacity="0.45" style="animation: ferScales 3.2s linear infinite;"/>
+          <path d="M170 900 C320 830 330 740 190 670 C60 605 50 520 210 462 C340 415 340 330 215 268 C140 230 120 180 170 130 C215 85 225 40 195 -30" stroke="#ffe2b0" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.45" transform="translate(-4,-2)"/>
+        </svg>
+
+        <!-- ===== Perfil ===== -->
+        <div style="position: relative; z-index: 1; padding: 4px; border: 1px solid #cfa15f; border-radius: 50%;">
+          <div style="border-radius: 50%; overflow: hidden; width: 120px; height: 120px;">
+            <img src="images/perfil.jpg" alt="Fer Riffel" style="width: 120px; height: 120px; display: block; object-fit: cover;">
+          </div>
+        </div>
+
+        <!-- ===== Nome ===== -->
+        <div style="position: relative; z-index: 1; font-family: 'Pinyon Script', cursive; font-size: 36px; color: #cfa15f; margin-top: 24px; line-height: 1;">prazer,</div>
+        <div style="position: relative; z-index: 1; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; letter-spacing: 0.16em; color: #f3e6dd; margin-top: 2px; text-align: center;">FER RIFFEL</div>
+
+        <!-- flourish curvo -->
+        <svg width="140" height="20" viewBox="0 0 140 20" fill="none" style="position: relative; z-index: 1; margin: 16px 0 18px;">
+          <path d="M6 10 C36 10 44 4 64 10" stroke="#cfa15f" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.9"/>
+          <path d="M134 10 C104 10 96 4 76 10" stroke="#cfa15f" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.9"/>
+          <rect x="66.5" y="6.5" width="7" height="7" transform="rotate(45 70 10)" fill="#e07b39"/>
+        </svg>
+
+        <!-- intro -->
+        <p style="position: relative; z-index: 1; font-family: 'Cormorant Garamond', serif; font-size: 17.5px; line-height: 1.74; color: rgba(243,230,221,0.86); text-align: center; margin: 0; text-wrap: pretty;">Atuo no encontro entre <strong style="color: #f3e6dd;">sexualidade integrada, corpo, energia vital e magnetismo</strong>. Conduzo processos de reconexão profunda, ativação e expansão para que desejo, prazer, clareza e poder pessoal encontrem sustentação no corpo e no campo.</p>
+
+        <!-- ===== CTA PULSANTE com brasas ===== -->
+        <div style="position: relative; z-index: 1; width: 100%; margin-top: 34px;">
+
+          <!-- brasas subindo -->
+          <div style="position: absolute; inset: 0; pointer-events: none; overflow: visible;">
+            <span style="position: absolute; left: 16%; bottom: 8px; width: 4px; height: 4px; border-radius: 50%; background: #f0a04a; box-shadow: 0 0 8px #e07b39; --drift: -10px; animation: ferEmber 3.2s ease-in 0s infinite;"></span>
+            <span style="position: absolute; left: 34%; bottom: 4px; width: 3px; height: 3px; border-radius: 50%; background: #f7c277; box-shadow: 0 0 7px #e07b39; --drift: 8px; animation: ferEmber 3.8s ease-in 0.6s infinite;"></span>
+            <span style="position: absolute; left: 52%; bottom: 10px; width: 5px; height: 5px; border-radius: 50%; background: #e07b39; box-shadow: 0 0 9px #e07b39; --drift: -6px; animation: ferEmber 4.2s ease-in 1.1s infinite;"></span>
+            <span style="position: absolute; left: 70%; bottom: 5px; width: 3px; height: 3px; border-radius: 50%; background: #f7c277; box-shadow: 0 0 7px #e07b39; --drift: 12px; animation: ferEmber 3.5s ease-in 1.7s infinite;"></span>
+            <span style="position: absolute; left: 86%; bottom: 9px; width: 4px; height: 4px; border-radius: 50%; background: #f0a04a; box-shadow: 0 0 8px #e07b39; --drift: -8px; animation: ferEmber 4s ease-in 0.3s infinite;"></span>
+          </div>
+
+          <a href="https://lp.fernandariffel.com.br/quiz" style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; box-sizing: border-box; background: linear-gradient(120deg, #e07b39 0%, #cfa15f 50%, #e07b39 100%); background-size: 220% auto; color: #2a0810; text-decoration: none; padding: 22px 24px 22px 30px; border-radius: 0 26px 26px 26px; overflow: hidden; animation: ferPulse 2.6s ease-in-out infinite, ferShimmer 6s linear infinite;">
+            <span style="position: absolute; top: 0; left: 0; right: 0; height: 50%; background: linear-gradient(to bottom, rgba(255,255,255,0.28), rgba(255,255,255,0)); pointer-events: none;"></span>
+            <span style="position: relative; display: flex; flex-direction: column; gap: 5px;">
+              <span style="font-size: 10px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(42,8,16,0.7);">Comece por aqui</span>
+              <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 20px; line-height: 1.28;">Descubra onde o prazer está bloqueado no seu corpo</span>
+            </span>
+            <span style="position: relative; font-size: 20px; flex-shrink: 0;">&rarr;</span>
+          </a>
+        </div>
+
+        <!-- ===== Ofertas ===== -->
+        <!-- Oferta 1 -->
+        <div style="position: relative; z-index: 1; width: 100%; margin-top: 36px; border-radius: 24px; padding: 1px; background: linear-gradient(160deg, rgba(207,161,95,0.5), rgba(207,161,95,0.08) 45%, rgba(207,161,95,0.4));">
+          <div style="border-radius: 23px; overflow: hidden; background: rgba(38,7,16,0.7);">
+            <img src="images/acm.jpg" alt="Sessão ACM" style="width: 100%; height: 196px; display: block; object-fit: cover;">
+            <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 9px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="width: 16px; height: 1px; background: #cfa15f;"></span>
+                <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: #cfa15f;">Sessão ACM</span>
+              </div>
+              <div style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.12; color: #f3e6dd;">Ativação de Campo Magnético</div>
+              <p style="font-family: 'Cormorant Garamond', serif; font-size: 15.5px; line-height: 1.62; color: rgba(243,230,221,0.74); margin: 0; text-wrap: pretty;">Sessão individual para alinhar o campo energético, ampliar permissão interna e destravar cocriações. Para momentos de decisão, expansão e mudança de vida — em sessão única ou pacotes de ativação.</p>
+              <a class="fer-cta-more" href="https://api.whatsapp.com/message/UQJGXPFI6K32D1?autoload=1&amp;app_absent=0">Saber mais &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oferta 2 -->
+        <div style="position: relative; z-index: 1; width: 100%; margin-top: 22px; border-radius: 24px; padding: 1px; background: linear-gradient(160deg, rgba(207,161,95,0.5), rgba(207,161,95,0.08) 45%, rgba(207,161,95,0.4));">
+          <div style="border-radius: 23px; overflow: hidden; background: rgba(38,7,16,0.7);">
+            <img src="images/fonte.jpg" alt="A Fonte" style="width: 100%; height: 196px; display: block; object-fit: cover;">
+            <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 9px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="width: 16px; height: 1px; background: #cfa15f;"></span>
+                <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: #cfa15f;">A Fonte</span>
+              </div>
+              <div style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.12; color: #f3e6dd;">Mentoria Coletiva &amp; Comunidade</div>
+              <p style="font-family: 'Cormorant Garamond', serif; font-size: 15.5px; line-height: 1.62; color: rgba(243,230,221,0.74); margin: 0; text-wrap: pretty;">Espaço de sustentação contínua para mulheres em expansão — para manter presença, clareza e magnetismo no cotidiano, sem oscilações. Aqui, potência não é evento: é cultivo.</p>
+              <a class="fer-cta-more" href="https://api.whatsapp.com/message/UQJGXPFI6K32D1?autoload=1&amp;app_absent=0">Saber mais &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oferta 3 -->
+        <div style="position: relative; z-index: 1; width: 100%; margin-top: 22px; border-radius: 24px; padding: 1px; background: linear-gradient(160deg, rgba(207,161,95,0.5), rgba(207,161,95,0.08) 45%, rgba(207,161,95,0.4));">
+          <div style="border-radius: 23px; overflow: hidden; background: rgba(38,7,16,0.7);">
+            <img src="images/devi.jpg" alt="DEVI" style="width: 100%; height: 196px; display: block; object-fit: cover;">
+            <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 9px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span style="width: 16px; height: 1px; background: #cfa15f;"></span>
+                <span style="font-size: 11px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: #cfa15f;">DEVI</span>
+              </div>
+              <div style="font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 26px; line-height: 1.12; color: #f3e6dd;">Mentoria Individual</div>
+              <p style="font-family: 'Cormorant Garamond', serif; font-size: 15.5px; line-height: 1.62; color: rgba(243,230,221,0.74); margin: 0; text-wrap: pretty;">Travessia individual de reformulação da sexualidade e despertar da potência erótica e magnética — para integrar corpo, desejo e presença como força vital habitada.</p>
+              <a class="fer-cta-more" href="https://api.whatsapp.com/message/UQJGXPFI6K32D1?autoload=1&amp;app_absent=0">Saber mais &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Manifesto ===== -->
+        <div style="position: relative; z-index: 1; margin: 48px 0 8px; text-align: center;">
+          <svg width="34" height="40" viewBox="0 0 34 40" fill="none" style="margin-bottom: 10px;">
+            <path d="M17 38 C9 30 6 22 10 14 C12 18 14 19 15 16 C16 12 13 8 17 2 C18 10 26 12 24 22 C23 30 22 34 17 38 Z" fill="#e07b39" opacity="0.9" style="animation: ferFlicker 1.6s ease-in-out infinite; transform-origin: center bottom;"/>
+            <path d="M17 36 C13 31 12 26 15 21 C16 24 18 24 18 21 C19 26 21 28 20 33 C19 35 18 35 17 36 Z" fill="#f7c277"/>
+          </svg>
+          <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 29px; line-height: 1.3; color: #cfa15f; text-wrap: balance;">Potência não é evento —<br />é cultivo.</div>
+        </div>
+
+        <!-- ===== Rodapé ===== -->
+        <svg width="140" height="20" viewBox="0 0 140 20" fill="none" style="position: relative; z-index: 1; margin: 26px 0 18px;">
+          <path d="M6 10 C36 10 44 4 64 10" stroke="#cfa15f" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.8"/>
+          <path d="M134 10 C104 10 96 4 76 10" stroke="#cfa15f" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.8"/>
+          <rect x="66.5" y="6.5" width="7" height="7" transform="rotate(45 70 10)" fill="#e07b39"/>
+        </svg>
+        <div style="position: relative; z-index: 1; font-family: 'Pinyon Script', cursive; font-size: 40px; color: #f3e6dd; line-height: 1;">Fer Riffel</div>
+        <div style="position: relative; z-index: 1; display: flex; gap: 10px; margin-top: 22px;">
+          <a class="fer-social" href="https://www.instagram.com/souferiffel/">Instagram</a>
+          <a class="fer-social" href="https://api.whatsapp.com/message/UQJGXPFI6K32D1?autoload=1&amp;app_absent=0">WhatsApp</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
